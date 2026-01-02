@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coderr/</title>
+    <link rel="icon" type="image/png" href="./assets/logo/favicon.png" />
+
+    <link rel="stylesheet" href="./shared/styles/variables.css">
+    <link rel="stylesheet" href="./shared/styles/standard.css">
+    <link rel="stylesheet" href="./shared/styles/form.css">
+    <link rel="stylesheet" href="./shared/styles/assets.css">
+    <link rel="stylesheet" href="./shared/styles/fonts.css">
+    <link rel="stylesheet" href="./shared/styles/header_footer.css">
+    <link rel="stylesheet" href="./styles/index.css">
+
+    <script src="./shared/scripts/redirect.js"></script>
+    <script src="./shared/scripts/ui_helper.js"></script>
+    
+    
+    <script src="./shared/scripts/config.js"></script>
+    <script src="./shared/scripts/auth.js"></script>
+    <script src="./shared/scripts/api.js"></script>
+    <script src="./shared/scripts/user_crud.js"></script>
+    <script src="./shared/scripts/template/header_template.js"></script>
+    <script src="./shared/scripts/header.js"></script>
+</head>
+
+<body onload="setHeader()" onclick="closeAllOpenedElements()">
+    <header class="main_header">
+
+        <a class="logo" href="./index.html">
+            <img src="./assets/logo/logo_coderr.svg" alt="" srcset="">
+        </a>
+
+        <div id="head_content_right" class="d_flex_cc_gm head_content_right"></div>
+    </header>
+
+    <main>
+        <section class="d_flex_cc_gl f_d_c" style="max-width: 900px; margin: 0 auto; padding: 2rem; text-align: left;">
+            <h1 class="font_prime_color">Datenschutzerklärung</h1>
+            
+            <h2>1. Verantwortlicher</h2>
+            <p>Verantwortlich für die Datenverarbeitung auf dieser Website ist:</p>
+            <p>
+                Robby Runge<br>
+                Weinberstraße 53<br>
+                E-Mail: mail@robby-runge.de
+            </p>
+
+            <h2>2. Erhebung und Speicherung personenbezogener Daten</h2>
+            <p>Diese Website ist ein Portfolio-Projekt zu Demonstrationszwecken. Folgende Daten können erhoben werden:</p>
+            <ul>
+                <li><strong>Registrierungsdaten:</strong> Name, E-Mail-Adresse, Passwort (verschlüsselt)</li>
+                <li><strong>Nutzerdaten:</strong> Profilbilder, Angebote, Bewertungen</li>
+                <li><strong>Technische Daten:</strong> IP-Adresse, Browser-Typ, Betriebssystem, Zugriffszeiten</li>
+            </ul>
+
+            <h2>3. Zweck der Datenverarbeitung</h2>
+            <p>Die erhobenen Daten werden zu folgenden Zwecken verwendet:</p>
+            <ul>
+                <li>Bereitstellung der Funktionalität der Plattform (Registrierung, Login, Angebotserstellung)</li>
+                <li>Kommunikation zwischen Business- und Customer-Nutzern</li>
+                <li>Verwaltung von Aufträgen und Bewertungen</li>
+                <li>Technische Administration und Sicherheit der Website</li>
+            </ul>
+
+            <h2>4. Rechtsgrundlage</h2>
+            <p>Die Verarbeitung erfolgt auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sowie zur Erfüllung des Nutzungsvertrags (Art. 6 Abs. 1 lit. b DSGVO).</p>
+
+            <h2>5. Weitergabe von Daten</h2>
+            <p>Eine Weitergabe Ihrer Daten erfolgt nur in folgenden Fällen:</p>
+            <ul>
+                <li><strong>Hosting-Provider:</strong> Die Website wird auf einem externen Server gehostet</li>
+                <li><strong>API-Backend:</strong> Daten werden über eine REST-API verarbeitet</li>
+            </ul>
+            <p>Es findet keine Weitergabe an Dritte zu Werbezwecken statt.</p>
+
+            <h2>6. Speicherdauer</h2>
+            <p>Ihre Daten werden gespeichert, solange Sie ein aktives Benutzerkonto haben. Nach Löschung Ihres Accounts werden Ihre personenbezogenen Daten entfernt, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+
+            <h2>7. Cookies</h2>
+            <p>Diese Website verwendet localStorage und sessionStorage zur Speicherung von Authentifizierungs-Tokens. Diese Daten werden nur lokal in Ihrem Browser gespeichert und nicht an Dritte weitergegeben.</p>
+
+            <h2>8. Ihre Rechte</h2>
+            <p>Sie haben folgende Rechte bezüglich Ihrer personenbezogenen Daten:</p>
+            <ul>
+                <li><strong>Auskunft:</strong> Sie können Auskunft über Ihre gespeicherten Daten verlangen</li>
+                <li><strong>Berichtigung:</strong> Sie können die Korrektur falscher Daten verlangen</li>
+                <li><strong>Löschung:</strong> Sie können die Löschung Ihrer Daten verlangen</li>
+                <li><strong>Einschränkung:</strong> Sie können die Einschränkung der Verarbeitung verlangen</li>
+                <li><strong>Widerspruch:</strong> Sie können der Verarbeitung widersprechen</li>
+                <li><strong>Datenübertragbarkeit:</strong> Sie können Ihre Daten in einem strukturierten Format erhalten</li>
+            </ul>
+
+            <h2>9. SSL-Verschlüsselung</h2>
+            <p>Diese Website nutzt aus Sicherheitsgründen eine SSL-Verschlüsselung für die Übertragung vertraulicher Inhalte.</p>
+
+            <h2>10. Hinweis</h2>
+            <p><strong>Dies ist ein Portfolio-Projekt zu Demonstrationszwecken.</strong> Die Plattform dient ausschließlich der Präsentation von Programmierfähigkeiten und ist nicht für den kommerziellen Einsatz gedacht. Bitte verwenden Sie keine echten personenbezogenen Daten.</p>
+
+            <h2>11. Kontakt</h2>
+            <p>Bei Fragen zum Datenschutz können Sie sich jederzeit an mail@robby-runge.de wenden.</p>
+
+            <p style="margin-top: 2rem;"><em>Stand: November 2025</em></p>
+        </section>
+    </main>
+    <footer class="main_footer pad_l">
+        <a class="logo" href="./index.html">
+            <img src="./assets/logo/logo_coderr_light.svg" alt="" srcset="">
+        </a>
+        <p>© 2025 Coderr. All rights reserved.</p>
+        <div class="d_flex_cc_gm">
+            <a class="link" href="./imprint.html">Impressum</a>
+            <a class="link" href="./privacy_policy.html">Datenschutz</a>
+        </div>
+    </footer>
+</body>
+
+</html>
