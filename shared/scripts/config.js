@@ -9,7 +9,7 @@ const GUEST_LOGINS = {
     }
 }
 
-const API_BASE_URL = 'https://coderr.robby-runge.de/api/';
+const API_BASE_URL = 'https://api.coderr.robby-runge.de/api/';
 const STATIC_BASE_URL = 'https://coderr.robby-runge.de/';
 
 
